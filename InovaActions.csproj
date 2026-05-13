@@ -1,0 +1,221 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>9.0.30729</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{381D56F3-6E35-492F-977A-7374C7494C64}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>InovaActions</RootNamespace>
+    <AssemblyName>InovaActions</AssemblyName>
+    <TargetFrameworkVersion>v4.7</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <FileUpgradeFlags>
+    </FileUpgradeFlags>
+    <UpgradeBackupLocation>
+    </UpgradeBackupLocation>
+    <OldToolsVersion>4.0</OldToolsVersion>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="PresentationCore" />
+    <Reference Include="PresentationFramework" />
+    <Reference Include="System" />
+    <Reference Include="System.Core">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xaml" />
+    <Reference Include="System.Xml.Linq">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Data.DataSetExtensions">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+    <Reference Include="WindowsBase" />
+    <PackageReference Include="MilestoneSystems.VideoOS.Platform" Version="*" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Admin\InovaActionsAddUserControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Admin\InovaActionsAddUserControl.Designer.cs">
+      <DependentUpon>InovaActionsAddUserControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\InovaActionsHelpPage.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Admin\InovaActionsHelpPage.Designer.cs">
+      <DependentUpon>InovaActionsHelpPage.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\InovaActionsItemManager.cs" />
+    <Compile Include="Admin\InovaActionsTabPlugin.cs" />
+    <Compile Include="Admin\InovaActionsTabUserControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Admin\InovaActionsTabUserControl.Designer.cs">
+      <DependentUpon>InovaActionsTabUserControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\InovaActionsToolsOptionDialogPlugin.cs" />
+    <Compile Include="Admin\InovaActionsToolsOptionDialogUserControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Admin\InovaActionsToolsOptionDialogUserControl.designer.cs">
+      <DependentUpon>InovaActionsToolsOptionDialogUserControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\InovaActionsUserControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Admin\InovaActionsUserControl.Designer.cs">
+      <DependentUpon>InovaActionsUserControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\LicenseHandler.cs" />
+    <Compile Include="Admin\UserItem.cs" />
+    <Compile Include="Background\ActionMethod\AuditLogPollingService.cs" />
+    <Compile Include="Background\ActionMethod\EventPublisher.cs" />
+    <Compile Include="Background\ActionMethod\Helper.cs" />
+    <Compile Include="Background\ActionMethod\LogReader.cs" />
+    <Compile Include="Background\ActionMethod\UserHandler.cs" />
+    <Compile Include="Background\InovaActionsBackgroundPlugin.cs" />
+    <Compile Include="Background\Model\UserHeartbeatMessage.cs" />
+    <Compile Include="Background\Model\UserModel.cs" />
+    <Compile Include="Background\Model\UserSessionInfo.cs" />
+    <Compile Include="Background\Shared\LicenseState.cs" />
+    <Compile Include="Background\Shared\LogResourceManager.cs" />
+    <Compile Include="Background\Shared\MsgStrings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>MsgStrings.resx</DependentUpon>
+    </Compile>
+    <Compile Include="Background\Shared\UTIL.cs" />
+    <Compile Include="Client\InovaActionsPropertiesWpfUserControl.xaml.cs">
+      <DependentUpon>InovaActionsPropertiesWpfUserControl.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Client\InovaActionsSettingsPanelPlugin.cs" />
+    <Compile Include="Client\InovaActionsSettingsPanelControl.xaml.cs">
+      <DependentUpon>InovaActionsSettingsPanelControl.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Client\InovaActionsSidePanelPlugin.cs" />
+    <Compile Include="Client\InovaActionsSidePanelWpfUserControl.xaml.cs">
+      <DependentUpon>InovaActionsSidePanelWpfUserControl.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Client\InovaActionsViewItemPlugin.cs" />
+    <Compile Include="Client\InovaActionsViewItemManager.cs" />
+    <Compile Include="Client\InovaActionsViewItemToolbarPlugin.cs" />
+    <Compile Include="Client\InovaActionsViewItemWpfUserControl.xaml.cs">
+      <DependentUpon>InovaActionsViewItemWpfUserControl.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Client\InovaActionsWorkSpacePlugin.cs" />
+    <Compile Include="Client\InovaActionsWorkSpaceToolbarPlugin.cs" />
+    <Compile Include="Client\InovaActionsWorkSpaceViewItemManager.cs" />
+    <Compile Include="Client\InovaActionsWorkSpaceViewItemPlugin.cs" />
+    <Compile Include="Client\InovaActionsWorkSpaceViewItemWpfUserControl.xaml.cs">
+      <DependentUpon>InovaActionsWorkSpaceViewItemWpfUserControl.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\InovaActionsUserItemManager.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="InovaActionsDefinition.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Admin\InovaActionsAddUserControl.resx">
+      <DependentUpon>InovaActionsAddUserControl.cs</DependentUpon>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Admin\InovaActionsTabUserControl.resx">
+      <DependentUpon>InovaActionsTabUserControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Admin\InovaActionsToolsOptionDialogUserControl.resx">
+      <DependentUpon>InovaActionsToolsOptionDialogUserControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Background\Shared\MsgStrings.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>MsgStrings.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Resources\Server.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Admin\InovaActionsHelpPage.resx">
+      <DependentUpon>InovaActionsHelpPage.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Admin\InovaActionsUserControl.resx">
+      <DependentUpon>InovaActionsUserControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="plugin.def">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <None Include="Resources\NovaNet.Logo-1.png" />
+    <None Include="Resources\user %281%29.png" />
+    <None Include="Resources\action.png" />
+    <Resource Include="Resources\DummyItem.png" />
+    <Resource Include="Resources\WorkSpaceIcon.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Page Include="Client\InovaActionsPropertiesWpfUserControl.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Client\InovaActionsSettingsPanelControl.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Client\InovaActionsSidePanelWpfUserControl.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Client\InovaActionsViewItemWpfUserControl.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Client\InovaActionsWorkSpaceViewItemWpfUserControl.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+  <PropertyGroup>
+    <PostBuildEvent>copy /y "$(TargetPath)" "C:\Program Files\VideoOS\MIPPlugins\Novanetworks\InovaActions"</PostBuildEvent>
+  </PropertyGroup>
+</Project>

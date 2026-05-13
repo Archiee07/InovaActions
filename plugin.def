@@ -1,0 +1,5 @@
+<plugin>
+   <file name="InovaActions.dll"/>
+	<load env="Administration,SmartClient,Service"/>
+	
+</plugin>

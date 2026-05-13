@@ -1,0 +1,189 @@
+E:\MIP\ArsPlugins\src\InovaActions\InovaActions\bin\Debug\plugin.def
+E:\MIP\ArsPlugins\src\InovaActions\InovaActions\bin\Debug\InovaActions.dll
+E:\MIP\ArsPlugins\src\InovaActions\InovaActions\bin\Debug\InovaActions.pdb
+E:\MIP\ArsPlugins\src\InovaActions\InovaActions\bin\Debug\VideoOS.Platform.dll
+E:\MIP\ArsPlugins\src\InovaActions\InovaActions\bin\Debug\ar-SA\VideoOS.Platform.resources.dll
+E:\MIP\ArsPlugins\src\InovaActions\InovaActions\bin\Debug\bg-BG\VideoOS.Platform.resources.dll
+E:\MIP\ArsPlugins\src\InovaActions\InovaActions\bin\Debug\cs-CZ\VideoOS.Platform.resources.dll
+E:\MIP\ArsPlugins\src\InovaActions\InovaActions\bin\Debug\da-DK\VideoOS.Platform.resources.dll
+E:\MIP\ArsPlugins\src\InovaActions\InovaActions\bin\Debug\de-DE\VideoOS.Platform.resources.dll
+E:\MIP\ArsPlugins\src\InovaActions\InovaActions\bin\Debug\el-GR\VideoOS.Platform.resources.dll
+E:\MIP\ArsPlugins\src\InovaActions\InovaActions\bin\Debug\es-ES\VideoOS.Platform.resources.dll
+E:\MIP\ArsPlugins\src\InovaActions\InovaActions\bin\Debug\fa-IR\VideoOS.Platform.resources.dll
+E:\MIP\ArsPlugins\src\InovaActions\InovaActions\bin\Debug\fi-FI\VideoOS.Platform.resources.dll
+E:\MIP\ArsPlugins\src\InovaActions\InovaActions\bin\Debug\fr-FR\VideoOS.Platform.resources.dll
+E:\MIP\ArsPlugins\src\InovaActions\InovaActions\bin\Debug\he-IL\VideoOS.Platform.resources.dll
+E:\MIP\ArsPlugins\src\InovaActions\InovaActions\bin\Debug\hi-IN\VideoOS.Platform.resources.dll
+E:\MIP\ArsPlugins\src\InovaActions\InovaActions\bin\Debug\hr-HR\VideoOS.Platform.resources.dll
+E:\MIP\ArsPlugins\src\InovaActions\InovaActions\bin\Debug\hu-HU\VideoOS.Platform.resources.dll
+E:\MIP\ArsPlugins\src\InovaActions\InovaActions\bin\Debug\is-IS\VideoOS.Platform.resources.dll
+E:\MIP\ArsPlugins\src\InovaActions\InovaActions\bin\Debug\it-IT\VideoOS.Platform.resources.dll
+E:\MIP\ArsPlugins\src\InovaActions\InovaActions\bin\Debug\ja-JP\VideoOS.Platform.resources.dll
+E:\MIP\ArsPlugins\src\InovaActions\InovaActions\bin\Debug\ko-KR\VideoOS.Platform.resources.dll
+E:\MIP\ArsPlugins\src\InovaActions\InovaActions\bin\Debug\nb-NO\VideoOS.Platform.resources.dll
+E:\MIP\ArsPlugins\src\InovaActions\InovaActions\bin\Debug\nl-NL\VideoOS.Platform.resources.dll
+E:\MIP\ArsPlugins\src\InovaActions\InovaActions\bin\Debug\pl-PL\VideoOS.Platform.resources.dll
+E:\MIP\ArsPlugins\src\InovaActions\InovaActions\bin\Debug\pt-BR\VideoOS.Platform.resources.dll
+E:\MIP\ArsPlugins\src\InovaActions\InovaActions\bin\Debug\ru-RU\VideoOS.Platform.resources.dll
+E:\MIP\ArsPlugins\src\InovaActions\InovaActions\bin\Debug\sk-SK\VideoOS.Platform.resources.dll
+E:\MIP\ArsPlugins\src\InovaActions\InovaActions\bin\Debug\sr-Latn-RS\VideoOS.Platform.resources.dll
+E:\MIP\ArsPlugins\src\InovaActions\InovaActions\bin\Debug\sv-SE\VideoOS.Platform.resources.dll
+E:\MIP\ArsPlugins\src\InovaActions\InovaActions\bin\Debug\th-TH\VideoOS.Platform.resources.dll
+E:\MIP\ArsPlugins\src\InovaActions\InovaActions\bin\Debug\tr-TR\VideoOS.Platform.resources.dll
+E:\MIP\ArsPlugins\src\InovaActions\InovaActions\bin\Debug\uk-UA\VideoOS.Platform.resources.dll
+E:\MIP\ArsPlugins\src\InovaActions\InovaActions\bin\Debug\vi-VN\VideoOS.Platform.resources.dll
+E:\MIP\ArsPlugins\src\InovaActions\InovaActions\bin\Debug\zh-CN\VideoOS.Platform.resources.dll
+E:\MIP\ArsPlugins\src\InovaActions\InovaActions\bin\Debug\zh-TW\VideoOS.Platform.resources.dll
+E:\MIP\ArsPlugins\src\InovaActions\InovaActions\obj\Debug\Client\InovaActionsPropertiesWpfUserControl.g.cs
+E:\MIP\ArsPlugins\src\InovaActions\InovaActions\obj\Debug\Client\InovaActionsSettingsPanelControl.g.cs
+E:\MIP\ArsPlugins\src\InovaActions\InovaActions\obj\Debug\Client\InovaActionsSidePanelWpfUserControl.g.cs
+E:\MIP\ArsPlugins\src\InovaActions\InovaActions\obj\Debug\Client\InovaActionsViewItemWpfUserControl.g.cs
+E:\MIP\ArsPlugins\src\InovaActions\InovaActions\obj\Debug\Client\InovaActionsWorkSpaceViewItemWpfUserControl.g.cs
+E:\MIP\ArsPlugins\src\InovaActions\InovaActions\obj\Debug\InovaActions_MarkupCompile.cache
+E:\MIP\ArsPlugins\src\InovaActions\InovaActions\obj\Debug\InovaActions_MarkupCompile.lref
+E:\MIP\ArsPlugins\src\InovaActions\InovaActions\obj\Debug\Client\InovaActionsPropertiesWpfUserControl.baml
+E:\MIP\ArsPlugins\src\InovaActions\InovaActions\obj\Debug\Client\InovaActionsSettingsPanelControl.baml
+E:\MIP\ArsPlugins\src\InovaActions\InovaActions\obj\Debug\Client\InovaActionsSidePanelWpfUserControl.baml
+E:\MIP\ArsPlugins\src\InovaActions\InovaActions\obj\Debug\Client\InovaActionsViewItemWpfUserControl.baml
+E:\MIP\ArsPlugins\src\InovaActions\InovaActions\obj\Debug\Client\InovaActionsWorkSpaceViewItemWpfUserControl.baml
+E:\MIP\ArsPlugins\src\InovaActions\InovaActions\obj\Debug\InovaActions.g.resources
+E:\MIP\ArsPlugins\src\InovaActions\InovaActions\obj\Debug\InovaActions.Admin.InovaActionsAddUserControl.resources
+E:\MIP\ArsPlugins\src\InovaActions\InovaActions\obj\Debug\InovaActions.Admin.InovaActionsTabUserControl.resources
+E:\MIP\ArsPlugins\src\InovaActions\InovaActions\obj\Debug\InovaActions.Admin.InovaActionsToolsOptionDialogUserControl.resources
+E:\MIP\ArsPlugins\src\InovaActions\InovaActions\obj\Debug\InovaActions.Admin.HelpPage.resources
+E:\MIP\ArsPlugins\src\InovaActions\InovaActions\obj\Debug\InovaActions.Admin.InovaActionsUserControl.resources
+E:\MIP\ArsPlugins\src\InovaActions\InovaActions\obj\Debug\InovaActions.Properties.Resources.resources
+E:\MIP\ArsPlugins\src\InovaActions\InovaActions\obj\Debug\InovaActions.csproj.GenerateResource.cache
+E:\MIP\ArsPlugins\src\InovaActions\InovaActions\obj\Debug\InovaActions.csproj.CoreCompileInputs.cache
+E:\MIP\ArsPlugins\src\InovaActions\InovaActions\obj\Debug\InovaActions.dll
+E:\MIP\ArsPlugins\src\InovaActions\InovaActions\obj\Debug\InovaActions.pdb
+C:\Users\Administrateur\Desktop\InovaActions\InovaActions\bin\Debug\plugin.def
+C:\Users\Administrateur\Desktop\InovaActions\InovaActions\bin\Debug\InovaActions.dll
+C:\Users\Administrateur\Desktop\InovaActions\InovaActions\bin\Debug\InovaActions.pdb
+C:\Users\Administrateur\Desktop\InovaActions\InovaActions\bin\Debug\VideoOS.Platform.dll
+C:\Users\Administrateur\Desktop\InovaActions\InovaActions\bin\Debug\ar-SA\VideoOS.Platform.resources.dll
+C:\Users\Administrateur\Desktop\InovaActions\InovaActions\bin\Debug\bg-BG\VideoOS.Platform.resources.dll
+C:\Users\Administrateur\Desktop\InovaActions\InovaActions\bin\Debug\cs-CZ\VideoOS.Platform.resources.dll
+C:\Users\Administrateur\Desktop\InovaActions\InovaActions\bin\Debug\da-DK\VideoOS.Platform.resources.dll
+C:\Users\Administrateur\Desktop\InovaActions\InovaActions\bin\Debug\de-DE\VideoOS.Platform.resources.dll
+C:\Users\Administrateur\Desktop\InovaActions\InovaActions\bin\Debug\el-GR\VideoOS.Platform.resources.dll
+C:\Users\Administrateur\Desktop\InovaActions\InovaActions\bin\Debug\es-ES\VideoOS.Platform.resources.dll
+C:\Users\Administrateur\Desktop\InovaActions\InovaActions\bin\Debug\fa-IR\VideoOS.Platform.resources.dll
+C:\Users\Administrateur\Desktop\InovaActions\InovaActions\bin\Debug\fi-FI\VideoOS.Platform.resources.dll
+C:\Users\Administrateur\Desktop\InovaActions\InovaActions\bin\Debug\fr-FR\VideoOS.Platform.resources.dll
+C:\Users\Administrateur\Desktop\InovaActions\InovaActions\bin\Debug\he-IL\VideoOS.Platform.resources.dll
+C:\Users\Administrateur\Desktop\InovaActions\InovaActions\bin\Debug\hi-IN\VideoOS.Platform.resources.dll
+C:\Users\Administrateur\Desktop\InovaActions\InovaActions\bin\Debug\hr-HR\VideoOS.Platform.resources.dll
+C:\Users\Administrateur\Desktop\InovaActions\InovaActions\bin\Debug\hu-HU\VideoOS.Platform.resources.dll
+C:\Users\Administrateur\Desktop\InovaActions\InovaActions\bin\Debug\is-IS\VideoOS.Platform.resources.dll
+C:\Users\Administrateur\Desktop\InovaActions\InovaActions\bin\Debug\it-IT\VideoOS.Platform.resources.dll
+C:\Users\Administrateur\Desktop\InovaActions\InovaActions\bin\Debug\ja-JP\VideoOS.Platform.resources.dll
+C:\Users\Administrateur\Desktop\InovaActions\InovaActions\bin\Debug\ko-KR\VideoOS.Platform.resources.dll
+C:\Users\Administrateur\Desktop\InovaActions\InovaActions\bin\Debug\nb-NO\VideoOS.Platform.resources.dll
+C:\Users\Administrateur\Desktop\InovaActions\InovaActions\bin\Debug\nl-NL\VideoOS.Platform.resources.dll
+C:\Users\Administrateur\Desktop\InovaActions\InovaActions\bin\Debug\pl-PL\VideoOS.Platform.resources.dll
+C:\Users\Administrateur\Desktop\InovaActions\InovaActions\bin\Debug\pt-BR\VideoOS.Platform.resources.dll
+C:\Users\Administrateur\Desktop\InovaActions\InovaActions\bin\Debug\ro-RO\VideoOS.Platform.resources.dll
+C:\Users\Administrateur\Desktop\InovaActions\InovaActions\bin\Debug\ru-RU\VideoOS.Platform.resources.dll
+C:\Users\Administrateur\Desktop\InovaActions\InovaActions\bin\Debug\sk-SK\VideoOS.Platform.resources.dll
+C:\Users\Administrateur\Desktop\InovaActions\InovaActions\bin\Debug\sr-Latn-RS\VideoOS.Platform.resources.dll
+C:\Users\Administrateur\Desktop\InovaActions\InovaActions\bin\Debug\sv-SE\VideoOS.Platform.resources.dll
+C:\Users\Administrateur\Desktop\InovaActions\InovaActions\bin\Debug\th-TH\VideoOS.Platform.resources.dll
+C:\Users\Administrateur\Desktop\InovaActions\InovaActions\bin\Debug\tr-TR\VideoOS.Platform.resources.dll
+C:\Users\Administrateur\Desktop\InovaActions\InovaActions\bin\Debug\uk-UA\VideoOS.Platform.resources.dll
+C:\Users\Administrateur\Desktop\InovaActions\InovaActions\bin\Debug\vi-VN\VideoOS.Platform.resources.dll
+C:\Users\Administrateur\Desktop\InovaActions\InovaActions\bin\Debug\zh-CN\VideoOS.Platform.resources.dll
+C:\Users\Administrateur\Desktop\InovaActions\InovaActions\bin\Debug\zh-TW\VideoOS.Platform.resources.dll
+C:\Users\Administrateur\Desktop\InovaActions\InovaActions\obj\Debug\InovaActions.csproj.AssemblyReference.cache
+C:\Users\Administrateur\Desktop\InovaActions\InovaActions\obj\Debug\Client\InovaActionsPropertiesWpfUserControl.g.cs
+C:\Users\Administrateur\Desktop\InovaActions\InovaActions\obj\Debug\Client\InovaActionsSettingsPanelControl.g.cs
+C:\Users\Administrateur\Desktop\InovaActions\InovaActions\obj\Debug\Client\InovaActionsSidePanelWpfUserControl.g.cs
+C:\Users\Administrateur\Desktop\InovaActions\InovaActions\obj\Debug\Client\InovaActionsViewItemWpfUserControl.g.cs
+C:\Users\Administrateur\Desktop\InovaActions\InovaActions\obj\Debug\Client\InovaActionsWorkSpaceViewItemWpfUserControl.g.cs
+C:\Users\Administrateur\Desktop\InovaActions\InovaActions\obj\Debug\InovaActions_MarkupCompile.cache
+C:\Users\Administrateur\Desktop\InovaActions\InovaActions\obj\Debug\InovaActions_MarkupCompile.lref
+C:\Users\Administrateur\Desktop\InovaActions\InovaActions\obj\Debug\Client\InovaActionsPropertiesWpfUserControl.baml
+C:\Users\Administrateur\Desktop\InovaActions\InovaActions\obj\Debug\Client\InovaActionsSettingsPanelControl.baml
+C:\Users\Administrateur\Desktop\InovaActions\InovaActions\obj\Debug\Client\InovaActionsSidePanelWpfUserControl.baml
+C:\Users\Administrateur\Desktop\InovaActions\InovaActions\obj\Debug\Client\InovaActionsViewItemWpfUserControl.baml
+C:\Users\Administrateur\Desktop\InovaActions\InovaActions\obj\Debug\Client\InovaActionsWorkSpaceViewItemWpfUserControl.baml
+C:\Users\Administrateur\Desktop\InovaActions\InovaActions\obj\Debug\InovaActions.g.resources
+C:\Users\Administrateur\Desktop\InovaActions\InovaActions\obj\Debug\InovaActions.Admin.InovaActionsAddUserControl.resources
+C:\Users\Administrateur\Desktop\InovaActions\InovaActions\obj\Debug\InovaActions.Admin.InovaActionsTabUserControl.resources
+C:\Users\Administrateur\Desktop\InovaActions\InovaActions\obj\Debug\InovaActions.Admin.InovaActionsToolsOptionDialogUserControl.resources
+C:\Users\Administrateur\Desktop\InovaActions\InovaActions\obj\Debug\InovaActions.Background.Shared.MsgStrings.resources
+C:\Users\Administrateur\Desktop\InovaActions\InovaActions\obj\Debug\InovaActions.Admin.HelpPage.resources
+C:\Users\Administrateur\Desktop\InovaActions\InovaActions\obj\Debug\InovaActions.Admin.InovaActionsUserControl.resources
+C:\Users\Administrateur\Desktop\InovaActions\InovaActions\obj\Debug\InovaActions.Properties.Resources.resources
+C:\Users\Administrateur\Desktop\InovaActions\InovaActions\obj\Debug\InovaActions.csproj.GenerateResource.cache
+C:\Users\Administrateur\Desktop\InovaActions\InovaActions\obj\Debug\InovaActions.csproj.CoreCompileInputs.cache
+C:\Users\Administrateur\Desktop\InovaActions\InovaActions\obj\Debug\InovaAct.1C99FE94.Up2Date
+C:\Users\Administrateur\Desktop\InovaActions\InovaActions\obj\Debug\InovaActions.dll
+C:\Users\Administrateur\Desktop\InovaActions\InovaActions\obj\Debug\InovaActions.pdb
+E:\MIP\ArsPlugins\src\InovaActions\InovaActions\bin\Debug\ro-RO\VideoOS.Platform.resources.dll
+E:\MIP\ArsPlugins\src\InovaActions\InovaActions\obj\Debug\InovaActions.Background.Shared.MsgStrings.resources
+E:\MIP\ArsPlugins\src\InovaActions\InovaActions\obj\Debug\InovaActions.csproj.CopyComplete
+E:\MIP\ArsPlugins\src\InovaActions\InovaActions\obj\Debug\InovaActions.csproj.AssemblyReference.cache
+C:\Users\Administrateur\Desktop\New Source Code_07012026\InovaActions\bin\Debug\plugin.def
+C:\Users\Administrateur\Desktop\New Source Code_07012026\InovaActions\bin\Debug\InovaActions.dll
+C:\Users\Administrateur\Desktop\New Source Code_07012026\InovaActions\bin\Debug\InovaActions.pdb
+C:\Users\Administrateur\Desktop\New Source Code_07012026\InovaActions\bin\Debug\VideoOS.Platform.dll
+C:\Users\Administrateur\Desktop\New Source Code_07012026\InovaActions\bin\Debug\ar-SA\VideoOS.Platform.resources.dll
+C:\Users\Administrateur\Desktop\New Source Code_07012026\InovaActions\bin\Debug\bg-BG\VideoOS.Platform.resources.dll
+C:\Users\Administrateur\Desktop\New Source Code_07012026\InovaActions\bin\Debug\cs-CZ\VideoOS.Platform.resources.dll
+C:\Users\Administrateur\Desktop\New Source Code_07012026\InovaActions\bin\Debug\da-DK\VideoOS.Platform.resources.dll
+C:\Users\Administrateur\Desktop\New Source Code_07012026\InovaActions\bin\Debug\de-DE\VideoOS.Platform.resources.dll
+C:\Users\Administrateur\Desktop\New Source Code_07012026\InovaActions\bin\Debug\el-GR\VideoOS.Platform.resources.dll
+C:\Users\Administrateur\Desktop\New Source Code_07012026\InovaActions\bin\Debug\es-ES\VideoOS.Platform.resources.dll
+C:\Users\Administrateur\Desktop\New Source Code_07012026\InovaActions\bin\Debug\fa-IR\VideoOS.Platform.resources.dll
+C:\Users\Administrateur\Desktop\New Source Code_07012026\InovaActions\bin\Debug\fi-FI\VideoOS.Platform.resources.dll
+C:\Users\Administrateur\Desktop\New Source Code_07012026\InovaActions\bin\Debug\fr-FR\VideoOS.Platform.resources.dll
+C:\Users\Administrateur\Desktop\New Source Code_07012026\InovaActions\bin\Debug\he-IL\VideoOS.Platform.resources.dll
+C:\Users\Administrateur\Desktop\New Source Code_07012026\InovaActions\bin\Debug\hi-IN\VideoOS.Platform.resources.dll
+C:\Users\Administrateur\Desktop\New Source Code_07012026\InovaActions\bin\Debug\hr-HR\VideoOS.Platform.resources.dll
+C:\Users\Administrateur\Desktop\New Source Code_07012026\InovaActions\bin\Debug\hu-HU\VideoOS.Platform.resources.dll
+C:\Users\Administrateur\Desktop\New Source Code_07012026\InovaActions\bin\Debug\is-IS\VideoOS.Platform.resources.dll
+C:\Users\Administrateur\Desktop\New Source Code_07012026\InovaActions\bin\Debug\it-IT\VideoOS.Platform.resources.dll
+C:\Users\Administrateur\Desktop\New Source Code_07012026\InovaActions\bin\Debug\ja-JP\VideoOS.Platform.resources.dll
+C:\Users\Administrateur\Desktop\New Source Code_07012026\InovaActions\bin\Debug\ko-KR\VideoOS.Platform.resources.dll
+C:\Users\Administrateur\Desktop\New Source Code_07012026\InovaActions\bin\Debug\nb-NO\VideoOS.Platform.resources.dll
+C:\Users\Administrateur\Desktop\New Source Code_07012026\InovaActions\bin\Debug\nl-NL\VideoOS.Platform.resources.dll
+C:\Users\Administrateur\Desktop\New Source Code_07012026\InovaActions\bin\Debug\pl-PL\VideoOS.Platform.resources.dll
+C:\Users\Administrateur\Desktop\New Source Code_07012026\InovaActions\bin\Debug\pt-BR\VideoOS.Platform.resources.dll
+C:\Users\Administrateur\Desktop\New Source Code_07012026\InovaActions\bin\Debug\ro-RO\VideoOS.Platform.resources.dll
+C:\Users\Administrateur\Desktop\New Source Code_07012026\InovaActions\bin\Debug\ru-RU\VideoOS.Platform.resources.dll
+C:\Users\Administrateur\Desktop\New Source Code_07012026\InovaActions\bin\Debug\sk-SK\VideoOS.Platform.resources.dll
+C:\Users\Administrateur\Desktop\New Source Code_07012026\InovaActions\bin\Debug\sr-Latn-RS\VideoOS.Platform.resources.dll
+C:\Users\Administrateur\Desktop\New Source Code_07012026\InovaActions\bin\Debug\sv-SE\VideoOS.Platform.resources.dll
+C:\Users\Administrateur\Desktop\New Source Code_07012026\InovaActions\bin\Debug\th-TH\VideoOS.Platform.resources.dll
+C:\Users\Administrateur\Desktop\New Source Code_07012026\InovaActions\bin\Debug\tr-TR\VideoOS.Platform.resources.dll
+C:\Users\Administrateur\Desktop\New Source Code_07012026\InovaActions\bin\Debug\uk-UA\VideoOS.Platform.resources.dll
+C:\Users\Administrateur\Desktop\New Source Code_07012026\InovaActions\bin\Debug\vi-VN\VideoOS.Platform.resources.dll
+C:\Users\Administrateur\Desktop\New Source Code_07012026\InovaActions\bin\Debug\zh-CN\VideoOS.Platform.resources.dll
+C:\Users\Administrateur\Desktop\New Source Code_07012026\InovaActions\bin\Debug\zh-TW\VideoOS.Platform.resources.dll
+C:\Users\Administrateur\Desktop\New Source Code_07012026\InovaActions\obj\Debug\InovaActions.csproj.AssemblyReference.cache
+C:\Users\Administrateur\Desktop\New Source Code_07012026\InovaActions\obj\Debug\Client\InovaActionsPropertiesWpfUserControl.g.cs
+C:\Users\Administrateur\Desktop\New Source Code_07012026\InovaActions\obj\Debug\Client\InovaActionsSettingsPanelControl.g.cs
+C:\Users\Administrateur\Desktop\New Source Code_07012026\InovaActions\obj\Debug\Client\InovaActionsSidePanelWpfUserControl.g.cs
+C:\Users\Administrateur\Desktop\New Source Code_07012026\InovaActions\obj\Debug\Client\InovaActionsViewItemWpfUserControl.g.cs
+C:\Users\Administrateur\Desktop\New Source Code_07012026\InovaActions\obj\Debug\Client\InovaActionsWorkSpaceViewItemWpfUserControl.g.cs
+C:\Users\Administrateur\Desktop\New Source Code_07012026\InovaActions\obj\Debug\InovaActions_MarkupCompile.cache
+C:\Users\Administrateur\Desktop\New Source Code_07012026\InovaActions\obj\Debug\InovaActions_MarkupCompile.lref
+C:\Users\Administrateur\Desktop\New Source Code_07012026\InovaActions\obj\Debug\Client\InovaActionsPropertiesWpfUserControl.baml
+C:\Users\Administrateur\Desktop\New Source Code_07012026\InovaActions\obj\Debug\Client\InovaActionsSettingsPanelControl.baml
+C:\Users\Administrateur\Desktop\New Source Code_07012026\InovaActions\obj\Debug\Client\InovaActionsSidePanelWpfUserControl.baml
+C:\Users\Administrateur\Desktop\New Source Code_07012026\InovaActions\obj\Debug\Client\InovaActionsViewItemWpfUserControl.baml
+C:\Users\Administrateur\Desktop\New Source Code_07012026\InovaActions\obj\Debug\Client\InovaActionsWorkSpaceViewItemWpfUserControl.baml
+C:\Users\Administrateur\Desktop\New Source Code_07012026\InovaActions\obj\Debug\InovaActions.g.resources
+C:\Users\Administrateur\Desktop\New Source Code_07012026\InovaActions\obj\Debug\InovaActions.Admin.InovaActionsAddUserControl.resources
+C:\Users\Administrateur\Desktop\New Source Code_07012026\InovaActions\obj\Debug\InovaActions.Admin.InovaActionsTabUserControl.resources
+C:\Users\Administrateur\Desktop\New Source Code_07012026\InovaActions\obj\Debug\InovaActions.Admin.InovaActionsToolsOptionDialogUserControl.resources
+C:\Users\Administrateur\Desktop\New Source Code_07012026\InovaActions\obj\Debug\InovaActions.Background.Shared.MsgStrings.resources
+C:\Users\Administrateur\Desktop\New Source Code_07012026\InovaActions\obj\Debug\InovaActions.Admin.HelpPage.resources
+C:\Users\Administrateur\Desktop\New Source Code_07012026\InovaActions\obj\Debug\InovaActions.Admin.InovaActionsUserControl.resources
+C:\Users\Administrateur\Desktop\New Source Code_07012026\InovaActions\obj\Debug\InovaActions.Properties.Resources.resources
+C:\Users\Administrateur\Desktop\New Source Code_07012026\InovaActions\obj\Debug\InovaActions.csproj.GenerateResource.cache
+C:\Users\Administrateur\Desktop\New Source Code_07012026\InovaActions\obj\Debug\InovaActions.csproj.CoreCompileInputs.cache
+C:\Users\Administrateur\Desktop\New Source Code_07012026\InovaActions\obj\Debug\InovaAct.1C99FE94.Up2Date
+C:\Users\Administrateur\Desktop\New Source Code_07012026\InovaActions\obj\Debug\InovaActions.dll
+C:\Users\Administrateur\Desktop\New Source Code_07012026\InovaActions\obj\Debug\InovaActions.pdb
